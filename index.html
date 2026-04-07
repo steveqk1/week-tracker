@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weeks 1–10 Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Weeks 1–10</h1>
+      <p class="subtitle">Track completion and notes for each week.</p>
+      <div class="progress-block" aria-live="polite">
+        <div class="progress-label">
+          <span>Overall progress</span>
+          <span class="progress-fraction" id="progressFraction">0 / 10</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-labelledby="progressLabel" id="progressBar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span id="progressLabel" class="visually-hidden">Weeks completed</span>
+      </div>
+    </header>
+
+    <main class="week-list" id="weekList"></main>
+
+    <footer class="footer">
+      <button type="button" class="btn-secondary" id="resetBtn">Reset all</button>
+      <p class="hint">Your data is saved in this browser only.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
